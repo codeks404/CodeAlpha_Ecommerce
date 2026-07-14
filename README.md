@@ -3,6 +3,8 @@
 A full-stack e-commerce web application built from scratch.
 
 **Stack:** React · Express.js · Node.js · MongoDB · JWT Auth
+##Live Site
+ https://shopease-frontend-phi.vercel.app
 
 ## Features
 - Product listings with category filters and search
