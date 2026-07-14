@@ -1,5 +1,5 @@
 {
-  "name": "codealpha-ecommerce-backend",
+  "name": "shopease-backend",
   "version": "1.0.0",
   "description": "Backend for CodeAlpha E-commerce Store task",
   "main": "server.js",

@@ -2,7 +2,7 @@ export default function Footer() {
   return (
     <footer className="site-footer">
       <div className="container">
-        Markette — a CodeAlpha Full Stack Development project
+       ShopEase — Your everyday online store
       </div>
     </footer>
   );

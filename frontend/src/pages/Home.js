@@ -20,8 +20,8 @@ export default function Home() {
         if (activeCategory !== "All") params.append("category", activeCategory);
         if (search) params.append("search", search);
         const query = params.toString() ? `?${params.toString()}` : "";
-        const data = await api.getProducts(query);
-        setProducts(data);
+       const data = await api.getProducts(query);
+       setProducts(data.products);
       } catch (err) {
         setError("Couldn't load products. Is the backend running?");
       } finally {
@@ -36,9 +36,9 @@ export default function Home() {
   return (
     <div className="container">
       <div className="catalog-head">
-        <div className="eyebrow">New stock, every week</div>
-        <h1>Everyday goods, chosen well</h1>
-        <p>A small catalog of things worth keeping around — electronics, clothing, kitchen, and gear.</p>
+        <div className="eyebrow">Best deals, every day</div>
+        <h1>Shop everything, all in one place</h1>
+       <p>Browse our wide range of electronics, clothing, kitchen essentials, and sports gear.</p>
       </div>
 
       <div className="filter-row">

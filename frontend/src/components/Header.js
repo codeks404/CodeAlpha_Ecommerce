@@ -16,7 +16,7 @@ export default function Header() {
     <header className="site-header">
       <div className="container site-header-inner">
         <Link to="/" className="brand">
-          Market<span className="brand-mark">te</span>
+          Shop<span className="brand-mark">Ease</span>
         </Link>
 
         <nav className="nav-links">
