@@ -21,6 +21,8 @@ Database: MongoDB
 - User registration and login
 - Order processing and checkout
 - Order history
+- Pagination and MongoDB indexing
+- Fully deployed frontend (Vercel) and backend (Render)
 - JWT-based authentication for secure user sessions
 
 ## Setup
