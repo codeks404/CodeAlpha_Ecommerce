@@ -29,12 +29,16 @@ Database: MongoDB
 
 ### Backend
 cd backend
+
 npm install
 # Add your MongoDB URI and JWT secret to .env
 npm run seed
+
 npm run dev
 
 ### Frontend
 cd frontend
+
 npm install
+
 npm start
